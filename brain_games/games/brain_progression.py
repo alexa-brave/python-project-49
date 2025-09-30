@@ -26,8 +26,6 @@ def is_progression_game() -> tuple[str, str]:
     )
     # вариант упрощения решения от наставника
     correct_answer: int = subsequence.pop(position_unknown)
-    print(correct_answer)
-    print(subsequence, 'list without unk')
     subsequence.insert(position_unknown, '..')
     unknown: str = ' '.join(map(str, subsequence))
     return unknown, str(correct_answer)
