@@ -21,11 +21,21 @@ This project was built using these tools:
 | [ruff](https://docs.astral.sh/ruff/) | An extremely fast Python linter and code formatter, written in Rust |
 
 ## Setup
+On Mac OS or Linux:
 ```bash
 python3 -m pip install -U pip && pip install uv
 uv build
 uv tool install --force dist/hexlet_code-0.1.0-py3-none-any.whl
 ```
+
+On Windows:
+```shell
+curl -LsSf https://astral.sh/uv/install.sh | sh
+uv venv .venv
+.venv\Scripts\activate
+uv sync
+```
+
 ## Examples
 Run the game:
 ```bash
